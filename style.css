@@ -19,9 +19,10 @@ main{flex:1;padding-block:clamp(28px,5vw,64px)}
 @media(max-width:700px){.top{width:100%}.top img{width:100%;height:calc(100svh - 170px);min-height:260px;max-height:170vw;object-fit:cover;object-position:50% 30%}main:has(.top){padding-block:12px 8px}}
 .face{display:block;width:100%;height:auto}
 .list{list-style:none;padding-bottom:14px}
-.list a,.list span{display:inline-block;padding:6px 0;font-size:17.5px;line-height:1.5;text-decoration:none}
+.list a,.list span{display:inline-block;padding:6px 0;font-size:14px;line-height:1.5;text-decoration:none}
 .list a:hover{text-decoration:underline}
 .sub{color:var(--dim);padding-bottom:4px;font-size:14px}
+main>.sub{font-size:17.5px}
 .work{max-width:900px;margin:auto}
 .work>img,.more img,.more video{display:block;width:auto;max-width:100%;height:auto;max-height:max(520px,88vh)}
 .more{display:grid;gap:20px;padding-top:40px}
@@ -42,7 +43,8 @@ main{flex:1;padding-block:clamp(28px,5vw,64px)}
 footer{padding-block:16px 20px;display:flex;flex-wrap:wrap;column-gap:16px;font-size:13px;color:var(--dim)}
 footer a{padding:8px 0}
 @media(max-width:700px){
-body,.list a,.list span{font-size:15px}
+body,main>.sub{font-size:15px}
+.list a,.list span{font-size:12.5px}
 header h1{font-size:17px}
 .sub{font-size:12.5px}
 .cv{font-size:14.5px}
